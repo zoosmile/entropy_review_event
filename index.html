@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>리뷰 작성</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.button {
+    width: 420px;
+    height: 90px;
+    border-radius: 45px;
+    border: 3px solid #f5a3c7;
+    box-shadow: 0 0 20px rgba(255, 150, 200, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+    font-family: sans-serif;
+    cursor: pointer;
+    text-decoration: none;
+    background: #fff;
+    position: relative;
+}
+
+.button::before {
+    content: "";
+    position: absolute;
+    inset: 8px;
+    border-radius: 40px;
+    border: 2px solid #f7b6d2;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.heart {
+    font-size: 28px;
+    color: #f5a3c7;
+}
+
+.title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #ff4f8b;
+}
+
+.subtitle {
+    font-size: 18px;
+    color: #333;
+}
+
+.arrow {
+    font-size: 26px;
+    color: #f5a3c7;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- 립 앤 치크 -->
+<a class="button" href="https://docs.google.com/forms/d/1-ttc_5vd1NdRWTRS_t1OlMjh4UyvpzldQdBLzrdNfqU/viewform" target="_blank">
+    <div class="left">
+        <div class="heart">♥</div>
+        <div>
+            <div class="title">슬라이드 업 립 앤 치크</div>
+            <div class="subtitle">리뷰 작성하기</div>
+        </div>
+    </div>
+    <div class="arrow">›</div>
+</a>
+
+<!-- 참 틴트 -->
+<a class="button" href="https://docs.google.com/forms/d/1C6jnjkYXHTBoK3aXMcHYkc_OyNf_c7T65wtR94pxD8I/viewform" target="_blank">
+    <div class="left">
+        <div class="heart">♥</div>
+        <div>
+            <div class="title">참 틴트 스무디 에디션</div>
+            <div class="subtitle">리뷰 작성하기</div>
+        </div>
+    </div>
+    <div class="arrow">›</div>
+</a>
+
+</div>
+
+</body>
+</html>
